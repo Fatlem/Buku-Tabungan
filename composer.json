@@ -1,0 +1,14 @@
+{
+    "name": "sekolah/tabungan",
+    "description": "Sistem Informasi Buku Tabungan Sekolah",
+    "type": "project",
+    "require": {
+        "php": "^8.0",
+        "mpdf/mpdf": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
